@@ -1,0 +1,118 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f4f8;
+    font-size: 14px;
+}
+
+.tela-jogo {
+    height: 100vh;
+    overflow-y: auto;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+h2 {
+    font-size: 1.4em;
+    margin-bottom: 8px;
+}
+
+p {
+    margin: 6px 0;
+    font-size: 1em;
+}
+
+.feedback, .pontuacao, .medalha {
+    font-size: 0.95em;
+}
+
+.botao-opcao {
+    display: inline-block;
+    margin: 10px;
+    padding: 8px 16px;
+    font-size: 0.95em;
+    margin: 6px;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.botao-opcao:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.botao-opcao:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #388E3C, #1B5E20);
+}
+
+
+.tela-jogo {
+    text-align: center;
+    padding: 20px;
+}
+
+.botao-opcao {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+.botao-opcao:active {
+    transform: scale(0.95);
+    transition: transform 0.1s;
+}
+
+.feedback {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+.pontuacao {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.medalha {
+    font-size: 1.2em;
+    color: gold;
+    margin-top: 10px;
+}
+
+.barra-progresso {
+    width: 100%;
+    height: 20px;
+    background-color: #ddd;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.progresso {
+    height: 100%;
+    background-color: #4caf50;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.mascote-jogo {
+    width: 100px;
+    height: auto;
+    margin-bottom: 6px;
+}
